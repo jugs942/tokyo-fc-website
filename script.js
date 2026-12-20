@@ -12,8 +12,8 @@ document.addEventListener('DOMContentLoaded', () => {
     filtered.forEach(member => {
       const card = document.createElement('a');
       card.className = 'member-card';
-      card.href = member.lodestone;
-      card.target = '_blank';
+      card.href = `profiles/${member.id}.html`;
+      card.target = '_self';
       card.rel = 'noopener';
       card.innerHTML = `
         <img src="${member.face}" alt="${member.name}" loading="lazy">
