@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tokyo «nani?» — Free Company</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="stars"></div>
+  <header class="hero" style="background-image: linear-gradient(to bottom, rgba(10,12,20,0.4), rgba(10,12,20,0.9)), url('banner.jpg'); background-size: cover; background-position: center;">
+    <div class="hero-content">
+      <img src="emblem.jpg" alt="Tokyo Emblem" class="emblem">
+      <div class="tag">«nani?»</div>
+      <h1>Tokyo</h1>
+      <p class="slogan">"I'm gonna be a blitzball when I grow up!"</p>
+      <div class="meta">
+        <span>Midgardsormr [Aether]</span>
+        <span>•</span>
+        <span>Order of the Twin Adder</span>
+        <span>•</span>
+        <span>Formed July 26, 2026</span>
+      </div>
+    </div>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#roster">Roster</a>
+    <a href="#gallery">Gallery</a>
+    <a href="https://na.finalfantasyxiv.com/lodestone/freecompany/9232519973598048231/" target="_blank">Lodestone</a>
+  </nav>
+
+  <main>
+    <section id="about" class="about">
+      <h2>Company Information</h2>
+      <div class="info-grid">
+        <div class="info-card">
+          <h3>Status</h3>
+          <p><strong>Active:</strong> Always</p>
+          <p><strong>Recruitment:</strong> Open</p>
+          <p><strong>Members:</strong> 32</p>
+        </div>
+        <div class="info-card">
+          <h3>Estate</h3>
+          <p>Plot 36, 1 Ward</p>
+          <p>Shirogane (Small)</p>
+        </div>
+        <div class="info-card">
+          <h3>Focus</h3>
+          <p>Role-playing • Leveling • Casual • Hardcore • Dungeons • Trials • Raids • PvP</p>
+        </div>
+        <div class="info-card">
+          <h3>Seeking</h3>
+          <p>Tank • Healer • DPS • Crafter • Gatherer</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="roster" class="roster">
+      <h2>Roster</h2>
+      <div class="filters">
+        <button class="filter active" data-rank="all">All</button>
+        <button class="filter" data-rank="Master">Master</button>
+        <button class="filter" data-rank="Officer">Officers</button>
+        <button class="filter" data-rank="Member">Members</button>
+        <button class="filter" data-rank="Recruit">Recruits</button>
+      </div>
+      <div id="roster-grid" class="roster-grid"></div>
+    </section>
+
+    <section id="gallery" class="gallery">
+      <h2>Portraits</h2>
+      <div id="gallery-grid" class="gallery-grid"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Tokyo «nani?» • Midgardsormr [Aether]</p>
+    <p>Roster data pulled from The Lodestone • <a href="https://na.finalfantasyxiv.com/lodestone/freecompany/9232519973598048231/" target="_blank">View on Lodestone</a></p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
